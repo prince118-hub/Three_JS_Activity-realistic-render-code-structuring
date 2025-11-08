@@ -1,0 +1,51 @@
+# .gitignore for Three_JS_Activity4.2-4.3
+# Ignore node modules and build output
+/node_modules/
+/dist/
+/build/
+/.vite/
+/.vite/deps/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Runtime env files
+.env
+.env.*.local
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor folders
+.vscode/
+.idea/
+*.iml
+
+# Caches
+.cache/
+.parcel-cache/
+
+# Coverage
+/coverage/
+
+# Temporary
+tmp/
+temp/
+
+# Node repl history
+.node_repl_history
+
+# Misc
+*.tgz
+
+# Optional: ignore local OS-specific desktop.ini and other small cruft
+desktop.ini
+
+# Keep lockfiles and package.json committed so other developers can reproduce installs
+# (do not ignore package-lock.json or yarn.lock intentionally)
